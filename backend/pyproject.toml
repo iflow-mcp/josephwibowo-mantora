@@ -3,7 +3,7 @@ requires = ["hatchling>=1.25"]
 build-backend = "hatchling.build"
 
 [project]
-name = "mantora"
+name = "iflow-mcp_josephwibowo-mantora"
 description = "Local MCP proxy + observability session store + UI server"
 dynamic = ["version"]
 readme = "README.md"
